@@ -1,0 +1,15 @@
+{
+  "name": "party-lesson-editor",
+  "owner": {"name": "duyunzhoudyz"},
+  "metadata": {
+    "description": "基层党支部党课与三会一课材料助手（精简版）",
+    "version": "1.1.0"
+  },
+  "plugins": [{
+    "name": "party-lesson-editor",
+    "description": "党课资料整理、内容生成、三会一课记录整理与材料规范审校。",
+    "source": "./",
+    "strict": false,
+    "skills": ["./party-lesson-editor"]
+  }]
+}
