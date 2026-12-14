@@ -26,8 +26,6 @@ Claude 插件与市场名称统一为 `party-lesson-editor`，其中仅包含同
 
 默认输出 Markdown 或纯文本，并支持脚本提取 TXT/MD/DOCX、解析会议转写、规则审校和导出简单 Word 文档。扫描件 OCR、音频转写及复杂模板排版取决于运行环境。无真实会议资料只提供空白模板；缺失信息标【待补】，未核实信息标【待核】。引文需要原文或核验来源，成果交经办人复核。涉密材料不得输入联网工具，个人信息按需脱敏。
 
-## 维护与许可
+## 维护
 
 脚本命令与输入输出格式见 [脚本使用说明](party-lesson-editor/references/scripts.md)。运行 `python tools/validate.py` 检查包结构，运行 `python -m unittest discover -s tests -v` 测试脚本；这些检查不代替模型行为评测和材料审查。
-
-保留上游 [LICENSE](LICENSE) ，精简改造不改变 PolyForm Noncommercial 1.0.0 许可条件。

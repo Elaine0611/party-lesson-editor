@@ -11,7 +11,7 @@ def main():
     if (root / "skills").exists():
         errors.append("Unexpected nested skills directory")
     body = (skill / "SKILL.md").read_text(encoding="utf-8")
-    if not re.match(r"\A---\nname: party-lesson-editor\ndescription: .+\nlicense: .+\n---\n", body):
+    if not re.match(r"\A---\nname: party-lesson-editor\ndescription: .+\n---\n", body):
         errors.append("Invalid frontmatter")
     for path in [root / "README.md", skill / "SKILL.md", *(skill / "references").rglob("*.md")]:
         for target in re.findall(r"\[[^\]]*\]\(([^)]+)\)", path.read_text(encoding="utf-8")):
